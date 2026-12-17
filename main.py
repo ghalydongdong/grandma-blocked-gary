@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""Entry for u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e. L3: second beat/reversal, no soft stock ending, compressed."""
+"""u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e entry: second beat, compressed, revised."""
 from pathlib import Path
-TEXT="I accidentally blocked Uncle Gary on Facebook—don't fix it, just write down the steps so I can do Brenda next."
+PARTS=("I accidentally blocked Uncle Gary on Facebook—don't fix it, just ", "write down the steps so I can do Brenda next.")
 def emit():
-    out=Path("/output/entry.txt"); out.parent.mkdir(parents=True,exist_ok=True); out.write_text(TEXT,encoding="utf-8")
-if __name__=="__main__": emit()
+    out=Path("/output/entry.txt")
+    out.parent.mkdir(parents=True,exist_ok=True)
+    out.write_text("".join(PARTS),encoding="utf-8")
+if __name__=="__main__":
+    emit()
